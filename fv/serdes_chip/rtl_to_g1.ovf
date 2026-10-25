@@ -1,0 +1,54 @@
+#Copyright notice: Copyright 1997-2010 Cadence Design Systems, Inc. All rights reserved worldwide.
+
+
+ovf_setup -ungroup_separator { _ }
+
+ovf_transform \
+-module { rx_ctrl } \
+-type { tree } \
+-internal_type { 206 } \
+-internal_index { 18 } \
+-input { 4 add_268_62.A } \
+-output { 4 O1 } \
+-from { \
+   { 4 add_268_62 : UADD { { add_268_62.A } { 'b1 ZERO 4 } } } \
+   { O1 = { add_268_62.1 } } } \
+-to { \
+   { 4 inc_add_268_62_1 : UINC { { add_268_62.A } { 'b1 ZERO 4 } } } \
+   { O1 = { inc_add_268_62_1.1 } } }
+
+ovf_transform \
+-module { tx_ctrl } \
+-type { tree } \
+-internal_type { 206 } \
+-internal_index { 19 } \
+-input { 4 add_246_56.A } \
+-output { 4 O1 } \
+-from { \
+   { 4 add_246_56 : UADD { { add_246_56.A } { 'b1 ZERO 4 } } } \
+   { O1 = { add_246_56.1 } } } \
+-to { \
+   { 4 inc_add_246_56_2 : UINC { { add_246_56.A } { 'b1 ZERO 4 } } } \
+   { O1 = { inc_add_246_56_2.1 } } }
+
+ovf_uniquify \
+-module { decoder } \
+{ { RC_CG_HIER_INST2 RC_CG_MOD_AUTO_serdes_chip RC_CG_MOD_AUTO_serdes_chip_1 } } 
+ovf_uniquify \
+-module { encoder } \
+{ { RC_CG_HIER_INST3 RC_CG_MOD_AUTO_serdes_chip RC_CG_MOD_AUTO_serdes_chip_2 } } 
+ovf_uniquify \
+-module { piso } \
+{ { RC_CG_HIER_INST4 RC_CG_MOD_AUTO_serdes_chip RC_CG_MOD_AUTO_serdes_chip_3 } } 
+ovf_uniquify \
+-module { rx_ctrl } \
+{ { RC_CG_HIER_INST5 RC_CG_MOD_AUTO_serdes_chip RC_CG_MOD_AUTO_serdes_chip_4 } } 
+ovf_uniquify \
+-module { sipo } \
+{ { RC_CG_HIER_INST6 RC_CG_MOD_AUTO_serdes_chip RC_CG_MOD_AUTO_serdes_chip_5 } } 
+ovf_uniquify \
+-module { tx_ctrl } \
+{ { RC_CG_HIER_INST7 RC_CG_MOD_AUTO_serdes_chip RC_CG_MOD_AUTO_serdes_chip_6 } } 
+ovf_uniquify \
+-module { decoder } \
+{ { u_chk enc8b10b_core enc8b10b_core_55 } } 
