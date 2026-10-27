@@ -1,0 +1,153 @@
+##
+## LEF for PtnCells ;
+## created by Encounter v13.10-p003_1 on Tue Oct 27 21:26:47 2026
+##
+
+VERSION 5.6 ;
+
+BUSBITCHARS "[]" ;
+DIVIDERCHAR "/" ;
+
+MACRO serdes_chip
+  CLASS BLOCK ;
+  SIZE 870.0000 BY 750.0000 ;
+  FOREIGN serdes_chip 0.0000 0.0000 ;
+  ORIGIN 0 0 ;
+  SYMMETRY X Y R90 ;
+  PIN pad_clk
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pad_clk
+  PIN pad_rst_n
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pad_rst_n
+  PIN pad_loopback
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pad_loopback
+  PIN pad_tx_valid
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pad_tx_valid
+  PIN pad_parallel_data_in[7]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pad_parallel_data_in[7]
+  PIN pad_parallel_data_in[6]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pad_parallel_data_in[6]
+  PIN pad_parallel_data_in[5]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pad_parallel_data_in[5]
+  PIN pad_parallel_data_in[4]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pad_parallel_data_in[4]
+  PIN pad_parallel_data_in[3]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pad_parallel_data_in[3]
+  PIN pad_parallel_data_in[2]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pad_parallel_data_in[2]
+  PIN pad_parallel_data_in[1]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pad_parallel_data_in[1]
+  PIN pad_parallel_data_in[0]
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pad_parallel_data_in[0]
+  PIN pad_ser_rx
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pad_ser_rx
+  PIN pad_ser_rx_valid
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pad_ser_rx_valid
+  PIN pad_clr_error
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+  END pad_clr_error
+  PIN pad_tx_ready
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END pad_tx_ready
+  PIN pad_ser_tx
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END pad_ser_tx
+  PIN pad_ser_tx_valid
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END pad_ser_tx_valid
+  PIN pad_parallel_data_out[7]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END pad_parallel_data_out[7]
+  PIN pad_parallel_data_out[6]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END pad_parallel_data_out[6]
+  PIN pad_parallel_data_out[5]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END pad_parallel_data_out[5]
+  PIN pad_parallel_data_out[4]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END pad_parallel_data_out[4]
+  PIN pad_parallel_data_out[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END pad_parallel_data_out[3]
+  PIN pad_parallel_data_out[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END pad_parallel_data_out[2]
+  PIN pad_parallel_data_out[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END pad_parallel_data_out[1]
+  PIN pad_parallel_data_out[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END pad_parallel_data_out[0]
+  PIN pad_data_valid
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END pad_data_valid
+  PIN pad_rx_error
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END pad_rx_error
+  PIN pad_error_sticky
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END pad_error_sticky
+  PIN pad_busy
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+  END pad_busy
+  OBS
+    LAYER Metal1 ;
+      RECT 0.0000 0.0000 870.0000 750.0000 ;
+    LAYER Metal2 ;
+      RECT 0.0000 0.0000 870.0000 750.0000 ;
+    LAYER Metal3 ;
+      RECT 0.0000 0.0000 870.0000 750.0000 ;
+    LAYER Metal4 ;
+      RECT 0.0000 0.0000 870.0000 750.0000 ;
+    LAYER Metal5 ;
+      RECT 0.0000 0.0000 870.0000 750.0000 ;
+    LAYER Metal6 ;
+      RECT 0.0000 0.0000 870.0000 750.0000 ;
+  END
+END serdes_chip
+
+END LIBRARY

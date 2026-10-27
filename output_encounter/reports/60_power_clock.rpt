@@ -1,0 +1,112 @@
+*----------------------------------------------------------------------------------------
+*	Encounter 13.10-p003_1 (32bit) 04/17/2013 15:43 (Linux 2.6)
+*	
+*
+* 	Date & Time:	2026-Oct-27 21:26:47 (2026-Oct-27 15:26:47 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: serdes_chip
+*
+*	Liberty Libraries used: 
+*	        /home/buet/Downloads/digital/180nm/dig/lib/slow.lib
+*	        /home/buet/Downloads/digital/180nm/dig/lib/tpz973gwc.lib
+*
+*	Power Domain used: 
+*		Rail:        VDD 	Voltage:       1.62 
+*
+*       Power View : worst
+*
+*       User-Defined Activity : N.A.
+*
+*       Activity File: N.A.
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: 0.200000
+*
+*       Primary Input Activity: 0.200000
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs 
+*
+*       report_power -outfile output_encounter/reports/60_power_clock.rpt -clock_network all
+*
+-----------------------------------------------------------------------------------------
+
+
+Clock                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+sys_clk                           0.8573     0.08416   1.423e-05      0.9415       9.686 
+-----------------------------------------------------------------------------------------
+Total (excluding duplicates)      0.8573     0.08416   1.423e-05      0.9415       9.686 
+-----------------------------------------------------------------------------------------
+
+ 
+ 
+Instance Power Report for sys_clk clock network
+
+Instance                      Max Toggles   Total Toggles   Internal   Switching     Leakage       Total  Percentage    Cell
+                              Input Pins    Output Pins     Power      Power         Power         Power  (%)           Name
+----------------------------------------------------------------------------------------------------------------------------
+u_pad_clk                           2e+08           2e+08     0.7994     0.01987           0      0.8192       8.428    PDIDGZ
+u_core/decode_data/rc_gclk__L1_I0
+                                  1.1e+08         1.1e+08   0.006138    0.009344   1.619e-06     0.01548      0.1593    CLKBUFX8
+u_core/rc_gclk__L1_I0             1.1e+08         1.1e+08   0.006132    0.008922   1.619e-06     0.01506      0.1549    CLKBUFX8
+core_clk__L2_I0                     2e+08           2e+08   0.005746    0.007593   8.238e-07     0.01334      0.1372    CLKBUFX4
+u_core/data_in_latch/rc_gclk__L1_I0
+                                  1.1e+08         1.1e+08   0.006114    0.006632   1.619e-06     0.01275      0.1311    CLKBUFX8
+core_clk__L2_I1                     2e+08           2e+08   0.005735    0.006833   8.238e-07     0.01257      0.1293    CLKBUFX4
+u_core/encode_data/rc_gclk__L1_I0
+                                  1.1e+08         1.1e+08   0.006102    0.005951   1.619e-06     0.01205       0.124    CLKBUFX8
+u_core/par_to_ser/rc_gclk__L1_I0
+                                  1.1e+08         1.1e+08    0.00609    0.005196   1.619e-06     0.01129      0.1161    CLKBUFX8
+core_clk__L1_I0                     2e+08           2e+08   0.004511    0.004136   6.532e-07    0.008647     0.08897    CLKBUFX3
+u_core/tx_fsm/rc_gclk__L1_I0
+                                  1.1e+08         1.1e+08   0.001947    0.002851   5.962e-07    0.004799     0.04937    CLKBUFX2
+u_core/data_in_latch/RC_CG_HIER_INST1/g12
+                                    2e+08         1.1e+08   0.001623    0.001237   5.393e-07    0.002861     0.02943    AND2X1
+u_core/encode_data/RC_CG_HIER_INST3/g12
+                                    2e+08         1.1e+08   0.001618    0.001223   5.393e-07    0.002842     0.02924    AND2X1
+u_core/decode_data/RC_CG_HIER_INST2/g12
+                                    2e+08         1.1e+08   0.001534    0.001208   5.393e-07    0.002742     0.02821    AND2X1
+u_core/RC_CG_DECLONE_HIER_INST/g12
+                                    2e+08         1.1e+08   0.001533    0.001207   5.393e-07     0.00274     0.02819    AND2X1
+u_core/par_to_ser/RC_CG_HIER_INST4/g12
+                                    2e+08         1.1e+08   0.001532    0.001194   5.393e-07    0.002727     0.02806    AND2X1
+u_core/tx_fsm/RC_CG_HIER_INST7/g12
+                                    2e+08         1.1e+08   0.001601   0.0007679   5.393e-07    0.002369     0.02438    AND2X1
+----------------------------------------------------------------------------------------------------------------------------
+Total                                                         0.8573     0.08416   1.423e-05      0.9415       9.686    
+
+ 
+ 
+Master Clock Power including generated clocks
+--------------------------------------------------------------------------------
+sys_clk has total 16 instances
+generated clocks: 
+                         0.8573     0.08416   1.423e-05     0.9415      9.686%
+--------------------------------------------------------------------------------
+Clock network has total 16 instances
+                         0.8573     0.08416   1.423e-05     0.9415      9.686%
+
+
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+* 		Highest Average Power:                 u_pad_clk (PDIDGZ): 	    0.8192 
+* 		Highest Leakage Power: u_core/encode_data/u_core/g4074 (ADDFX2): 	 3.917e-06 
+* 		Total Cap: 	8.53275e-12 F
+* 		Total instances in design:   515
+* 		Total instances in design with no power:     0
+*          Total instances in design with no activity:     0
+* 		Total Fillers and Decap:     0
+-----------------------------------------------------------------------------------------
+

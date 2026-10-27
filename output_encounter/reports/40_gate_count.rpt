@@ -1,0 +1,7 @@
+Gate area 9.9792 um^2
+Level 0 Module serdes_chip                              Gates=      1062 Cells=     485 Area=   10597.9 um^2
+Level 1 Module u_core                                   Gates=1056       Cells=481      Area=   10538.0 um^2
+Level 2 Module u_core/decode_data                       Gates=414        Cells=253      Area=    4138.0 um^2
+Level 3 Module u_core/decode_data/u_chk                 Gates=158        Cells=113      Area=    1583.4 um^2
+Level 2 Module u_core/encode_data                       Gates=239        Cells=128      Area=    2388.4 um^2
+Level 3 Module u_core/encode_data/u_core                Gates=157        Cells=113      Area=    1566.7 um^2

@@ -1,0 +1,93 @@
+*----------------------------------------------------------------------------------------
+*	Encounter 13.10-p003_1 (32bit) 04/17/2013 15:43 (Linux 2.6)
+*	
+*
+* 	Date & Time:	2026-Oct-27 21:26:47 (2026-Oct-27 15:26:47 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: serdes_chip
+*
+*	Liberty Libraries used: 
+*	        /home/buet/Downloads/digital/180nm/dig/lib/slow.lib
+*	        /home/buet/Downloads/digital/180nm/dig/lib/tpz973gwc.lib
+*
+*	Power Domain used: 
+*		Rail:        VDD 	Voltage:       1.62 
+*
+*       Power View : worst
+*
+*       User-Defined Activity : N.A.
+*
+*       Activity File: N.A.
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: 0.200000
+*
+*       Primary Input Activity: 0.200000
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs 
+*
+*       report_power -outfile output_encounter/reports/60_power.rpt
+*
+-----------------------------------------------------------------------------------------
+
+
+Total Power 
+-----------------------------------------------------------------------------------------
+Total Internal Power:        9.31751425 	   95.8595%
+Total Switching Power:       0.40213173 	    4.1372%
+Total Leakage Power:         0.00032246 	    0.0033%
+Total Power:                 9.71996846 
+-----------------------------------------------------------------------------------------
+
+
+Group                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Sequential                        0.3517      0.0534   0.0001392      0.4052       4.169 
+Macro                                  0           0           0           0           0 
+IO                                 8.717     0.02545           0       8.743       89.94 
+Combinational                     0.1908       0.259   0.0001691      0.4499       4.629 
+Clock (Combinational)            0.05795      0.0643   1.423e-05      0.1223       1.258 
+Clock (Sequential)                     0           0           0           0           0 
+-----------------------------------------------------------------------------------------
+Total                              9.318      0.4021   0.0003225        9.72         100 
+-----------------------------------------------------------------------------------------
+
+
+Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+VDD                      1.62     0.6004      0.3767   0.0003225      0.9774       10.06 
+
+
+Clock                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+sys_clk                           0.8573     0.08416   1.423e-05      0.9415       9.686 
+-----------------------------------------------------------------------------------------
+Total (excluding duplicates)      0.8573     0.08416   1.423e-05      0.9415       9.686 
+-----------------------------------------------------------------------------------------
+
+
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+* 		Highest Average Power:                 u_pad_clk (PDIDGZ): 	    0.8192 
+* 		Highest Leakage Power: u_core/encode_data/u_core/g4074 (ADDFX2): 	 3.917e-06 
+* 		Total Cap: 	8.53275e-12 F
+* 		Total instances in design:   515
+* 		Total instances in design with no power:     0
+*          Total instances in design with no activity:     0
+* 		Total Fillers and Decap:     0
+-----------------------------------------------------------------------------------------
+
