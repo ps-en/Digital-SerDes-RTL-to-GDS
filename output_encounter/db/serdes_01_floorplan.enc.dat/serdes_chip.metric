@@ -1,0 +1,3 @@
+se::start_metric verifyConnectivity {-type special -noAntenna -report output_encounter/reports/01_power_connectivity.rpt}
+se::save_metric verify.conn {0}
+se::end_metric verifyConnectivity {-type special -noAntenna -report output_encounter/reports/01_power_connectivity.rpt}

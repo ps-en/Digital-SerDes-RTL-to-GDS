@@ -1,0 +1,1091 @@
+se::start_metric verifyConnectivity {-type special -noAntenna -report output_encounter/reports/01_power_connectivity.rpt}
+se::save_metric verify.conn {0}
+se::end_metric verifyConnectivity {-type special -noAntenna -report output_encounter/reports/01_power_connectivity.rpt}
+se::start_metric addEndCap {}
+se::save_metric place.endcap.count {106}
+se::save_metric place.endcap.area {352.5984 um^2}
+se::end_metric addEndCap {}
+se::start_metric addWellTap {}
+se::save_metric place.welltap.count {742}
+se::save_metric place.welltap.area {2468.1888 um^2}
+se::end_metric addWellTap {}
+se::start_metric placeDesign {}
+se::save_metric design.numStandardCell {1323}
+se::save_metric design.numNet {526}
+se::save_metric design.numFloatBlock {0}
+se::save_metric design.numFixedBlock {0}
+se::save_metric design.numSingleRowCell {1323}
+se::save_metric design.numDoubleRowCell {0}
+se::save_metric design.numMultiRowCell {0}
+se::save_metric design.numIoInst {38}
+se::save_metric design.numFixedIo {38}
+se::save_metric design.numFloatIo {0}
+se::save_metric design.numTerm {1836}
+se::save_metric design.numTermPerNet {3.49}
+se::save_metric design.util {15.209 %}
+se::save_metric design.pinDensity {0.459}
+se::save_metric place.totalNetLength {1.93e+04 um}
+se::save_metric cputime {0:0:11}
+se::save_metric realtime {0:0:9}
+se::save_metric mem {396.4M}
+se::end_metric placeDesign {}
+se::start_metric trialRoute {}
+se::save_metric trialRoute.cputime {0:00:00.0}
+se::save_metric trialRoute.realtime {0:00:00.0}
+se::save_metric trialRoute.mem {396.4M}
+se::save_metric trialRoute.meminc {0.0M}
+se::save_metric trialRoute.peakmem {0.0M}
+se::save_metric trialRoute.overCon.horizontal {0.000%}
+se::save_metric trialRoute.overCon.vertical {0.000%}
+se::save_metric trialRoute.gcellArray.columns {181}
+se::save_metric trialRoute.gcellArray.rows {137}
+se::save_metric trialRoute.maxroutelayer {6}
+se::save_metric trialRoute.wirelength.total {2.241e+04um}
+se::save_metric trialRoute.via.total {3621}
+se::save_metric trialRoute.wirelength.<M1> {0.000e+00um}
+se::save_metric trialRoute.via.<M1> {1746}
+se::save_metric trialRoute.wirelength.<M2> {7.193e+03um}
+se::save_metric trialRoute.via.<M2> {1507}
+se::save_metric trialRoute.wirelength.<M3> {1.069e+04um}
+se::save_metric trialRoute.via.<M3> {254}
+se::save_metric trialRoute.wirelength.<M4> {1.919e+03um}
+se::save_metric trialRoute.via.<M4> {82}
+se::save_metric trialRoute.wirelength.<M5> {2.457e+03um}
+se::save_metric trialRoute.via.<M5> {32}
+se::save_metric trialRoute.wirelength.<M6> {1.488e+02um}
+se::save_metric trialRoute.via.<M6> {0}
+se::end_metric trialRoute {}
+se::start_metric timeDesign {-preCts}
+se::save_metric timing.setup.WNS.all {0.425 ns }
+se::save_metric timing.setup.TNS.all {0.000 ns }
+se::save_metric timing.setup.numPaths.all {174}
+se::save_metric timing.setup.numViolatingPaths.all {0}
+se::save_metric timing.setup.WNS.reg2reg {0.628 ns }
+se::save_metric timing.setup.TNS.reg2reg {0.000 ns }
+se::save_metric timing.setup.numPaths.reg2reg {83}
+se::save_metric timing.setup.numViolatingPaths.reg2reg {0}
+se::save_metric timing.setup.WNS.in2reg {0.425 ns }
+se::save_metric timing.setup.TNS.in2reg {0.000 ns }
+se::save_metric timing.setup.numPaths.in2reg {76}
+se::save_metric timing.setup.numViolatingPaths.in2reg {0}
+se::save_metric timing.setup.WNS.reg2out {2.130 ns }
+se::save_metric timing.setup.TNS.reg2out {0.000 ns }
+se::save_metric timing.setup.numPaths.reg2out {15}
+se::save_metric timing.setup.numViolatingPaths.reg2out {0}
+se::save_metric timing.setup.WNS.in2out {1.531 ns }
+se::save_metric timing.setup.TNS.in2out {0.000 ns }
+se::save_metric timing.setup.numPaths.in2out {1}
+se::save_metric timing.setup.numViolatingPaths.in2out {0}
+se::save_metric timing.setup.WNS.clkgate {4.222 ns }
+se::save_metric timing.setup.TNS.clkgate {0.000 ns }
+se::save_metric timing.setup.numPaths.clkgate {6}
+se::save_metric timing.setup.numViolatingPaths.clkgate {0}
+se::save_metric timing.DRV.maxCap.real.nets {0}
+se::save_metric timing.DRV.maxCap.real.terms {0}
+se::save_metric timing.DRV.maxCap.real.Worst {0.000}
+se::save_metric timing.DRV.maxCap.total.nets {0}
+se::save_metric timing.DRV.maxCap.total.terms {0}
+se::save_metric timing.DRV.maxTran.real.nets {0}
+se::save_metric timing.DRV.maxTran.real.terms {0}
+se::save_metric timing.DRV.maxTran.real.Worst {0.000}
+se::save_metric timing.DRV.maxTran.total.nets {0}
+se::save_metric timing.DRV.maxTran.total.terms {0}
+se::save_metric timing.DRV.maxFanout.real.nets {1}
+se::save_metric timing.DRV.maxFanout.real.terms {1}
+se::save_metric timing.DRV.maxFanout.real.Worst {-42.000}
+se::save_metric timing.DRV.maxFanout.total.nets {1}
+se::save_metric timing.DRV.maxFanout.total.terms {1}
+se::save_metric design.util {10.412 %}
+se::save_metric route.overconH {0.000 %}
+se::save_metric route.overconV {0.000 %}
+se::save_metric route.overcon.total {0.000 %}
+se::save_metric route.overcon.worst {0.000 %}
+se::save_metric route.overcon.max {0.000 }
+se::save_metric cputime {0:00:00.6 }
+se::save_metric realtime {0:00:00.0 }
+se::save_metric mem {436.273 M}
+se::end_metric timeDesign {-preCts}
+se::start_metric trialRoute {}
+se::save_metric trialRoute.cputime {0:00:00.0}
+se::save_metric trialRoute.realtime {0:00:00.0}
+se::save_metric trialRoute.mem {440.8M}
+se::save_metric trialRoute.meminc {0.6M}
+se::save_metric trialRoute.peakmem {0.0M}
+se::save_metric trialRoute.overCon.horizontal {0.000%}
+se::save_metric trialRoute.overCon.vertical {0.000%}
+se::save_metric trialRoute.gcellArray.columns {181}
+se::save_metric trialRoute.gcellArray.rows {137}
+se::save_metric trialRoute.maxroutelayer {6}
+se::save_metric trialRoute.wirelength.total {2.241e+04um}
+se::save_metric trialRoute.via.total {3621}
+se::save_metric trialRoute.wirelength.<M1> {0.000e+00um}
+se::save_metric trialRoute.via.<M1> {1746}
+se::save_metric trialRoute.wirelength.<M2> {7.193e+03um}
+se::save_metric trialRoute.via.<M2> {1507}
+se::save_metric trialRoute.wirelength.<M3> {1.069e+04um}
+se::save_metric trialRoute.via.<M3> {254}
+se::save_metric trialRoute.wirelength.<M4> {1.919e+03um}
+se::save_metric trialRoute.via.<M4> {82}
+se::save_metric trialRoute.wirelength.<M5> {2.457e+03um}
+se::save_metric trialRoute.via.<M5> {32}
+se::save_metric trialRoute.wirelength.<M6> {1.488e+02um}
+se::save_metric trialRoute.via.<M6> {0}
+se::end_metric trialRoute {}
+se::start_metric trialRoute {}
+se::save_metric trialRoute.cputime {0:00:00.1}
+se::save_metric trialRoute.realtime {0:00:00.0}
+se::save_metric trialRoute.mem {486.8M}
+se::save_metric trialRoute.meminc {0.0M}
+se::save_metric trialRoute.peakmem {492.2M}
+se::save_metric trialRoute.overCon.horizontal {0.000%}
+se::save_metric trialRoute.overCon.vertical {0.000%}
+se::save_metric trialRoute.gcellArray.columns {181}
+se::save_metric trialRoute.gcellArray.rows {137}
+se::save_metric trialRoute.maxroutelayer {6}
+se::save_metric trialRoute.wirelength.total {2.241e+04um}
+se::save_metric trialRoute.via.total {3634}
+se::save_metric trialRoute.wirelength.<M1> {0.000e+00um}
+se::save_metric trialRoute.via.<M1> {1748}
+se::save_metric trialRoute.wirelength.<M2> {7.158e+03um}
+se::save_metric trialRoute.via.<M2> {1510}
+se::save_metric trialRoute.wirelength.<M3> {1.061e+04um}
+se::save_metric trialRoute.via.<M3> {257}
+se::save_metric trialRoute.wirelength.<M4> {1.936e+03um}
+se::save_metric trialRoute.via.<M4> {87}
+se::save_metric trialRoute.wirelength.<M5> {2.554e+03um}
+se::save_metric trialRoute.via.<M5> {32}
+se::save_metric trialRoute.wirelength.<M6> {1.528e+02um}
+se::save_metric trialRoute.via.<M6> {0}
+se::end_metric trialRoute {}
+se::start_metric trialRoute {}
+se::save_metric trialRoute.cputime {0:00:00.0}
+se::save_metric trialRoute.realtime {0:00:00.0}
+se::save_metric trialRoute.mem {483.8M}
+se::save_metric trialRoute.meminc {0.0M}
+se::save_metric trialRoute.peakmem {0.0M}
+se::save_metric trialRoute.overCon.horizontal {0.000%}
+se::save_metric trialRoute.overCon.vertical {0.000%}
+se::save_metric trialRoute.gcellArray.columns {181}
+se::save_metric trialRoute.gcellArray.rows {137}
+se::save_metric trialRoute.maxroutelayer {6}
+se::save_metric trialRoute.wirelength.total {2.241e+04um}
+se::save_metric trialRoute.via.total {3634}
+se::save_metric trialRoute.wirelength.<M1> {0.000e+00um}
+se::save_metric trialRoute.via.<M1> {1748}
+se::save_metric trialRoute.wirelength.<M2> {7.158e+03um}
+se::save_metric trialRoute.via.<M2> {1510}
+se::save_metric trialRoute.wirelength.<M3> {1.061e+04um}
+se::save_metric trialRoute.via.<M3> {257}
+se::save_metric trialRoute.wirelength.<M4> {1.936e+03um}
+se::save_metric trialRoute.via.<M4> {87}
+se::save_metric trialRoute.wirelength.<M5> {2.554e+03um}
+se::save_metric trialRoute.via.<M5> {32}
+se::save_metric trialRoute.wirelength.<M6> {1.528e+02um}
+se::save_metric trialRoute.via.<M6> {0}
+se::end_metric trialRoute {}
+se::start_metric trialRoute {}
+se::save_metric trialRoute.cputime {0:00:00.1}
+se::save_metric trialRoute.realtime {0:00:00.0}
+se::save_metric trialRoute.mem {496.4M}
+se::save_metric trialRoute.meminc {0.0M}
+se::save_metric trialRoute.peakmem {502.2M}
+se::save_metric trialRoute.overCon.horizontal {0.000%}
+se::save_metric trialRoute.overCon.vertical {0.000%}
+se::save_metric trialRoute.gcellArray.columns {181}
+se::save_metric trialRoute.gcellArray.rows {137}
+se::save_metric trialRoute.maxroutelayer {6}
+se::save_metric trialRoute.wirelength.total {2.240e+04um}
+se::save_metric trialRoute.via.total {3633}
+se::save_metric trialRoute.wirelength.<M1> {0.000e+00um}
+se::save_metric trialRoute.via.<M1> {1748}
+se::save_metric trialRoute.wirelength.<M2> {7.245e+03um}
+se::save_metric trialRoute.via.<M2> {1509}
+se::save_metric trialRoute.wirelength.<M3> {1.073e+04um}
+se::save_metric trialRoute.via.<M3> {257}
+se::save_metric trialRoute.wirelength.<M4> {1.844e+03um}
+se::save_metric trialRoute.via.<M4> {87}
+se::save_metric trialRoute.wirelength.<M5> {2.433e+03um}
+se::save_metric trialRoute.via.<M5> {32}
+se::save_metric trialRoute.wirelength.<M6> {1.528e+02um}
+se::save_metric trialRoute.via.<M6> {0}
+se::end_metric trialRoute {}
+se::start_metric trialRoute {}
+se::save_metric trialRoute.cputime {0:00:00.0}
+se::save_metric trialRoute.realtime {0:00:00.0}
+se::save_metric trialRoute.mem {493.9M}
+se::save_metric trialRoute.meminc {0.0M}
+se::save_metric trialRoute.peakmem {0.0M}
+se::save_metric trialRoute.overCon.horizontal {0.000%}
+se::save_metric trialRoute.overCon.vertical {0.000%}
+se::save_metric trialRoute.gcellArray.columns {181}
+se::save_metric trialRoute.gcellArray.rows {137}
+se::save_metric trialRoute.maxroutelayer {6}
+se::save_metric trialRoute.wirelength.total {2.240e+04um}
+se::save_metric trialRoute.via.total {3633}
+se::save_metric trialRoute.wirelength.<M1> {0.000e+00um}
+se::save_metric trialRoute.via.<M1> {1748}
+se::save_metric trialRoute.wirelength.<M2> {7.245e+03um}
+se::save_metric trialRoute.via.<M2> {1509}
+se::save_metric trialRoute.wirelength.<M3> {1.073e+04um}
+se::save_metric trialRoute.via.<M3> {257}
+se::save_metric trialRoute.wirelength.<M4> {1.844e+03um}
+se::save_metric trialRoute.via.<M4> {87}
+se::save_metric trialRoute.wirelength.<M5> {2.433e+03um}
+se::save_metric trialRoute.via.<M5> {32}
+se::save_metric trialRoute.wirelength.<M6> {1.528e+02um}
+se::save_metric trialRoute.via.<M6> {0}
+se::end_metric trialRoute {}
+se::start_metric optDesign {-preCts}
+se::save_metric timing.setup.WNS.all {0.307 ns }
+se::save_metric timing.setup.TNS.all {0.000 ns }
+se::save_metric timing.setup.numPaths.all {174}
+se::save_metric timing.setup.numViolatingPaths.all {0}
+se::save_metric timing.setup.WNS.reg2reg {0.307 ns }
+se::save_metric timing.setup.TNS.reg2reg {0.000 ns }
+se::save_metric timing.setup.numPaths.reg2reg {83}
+se::save_metric timing.setup.numViolatingPaths.reg2reg {0}
+se::save_metric timing.setup.WNS.in2reg {0.700 ns }
+se::save_metric timing.setup.TNS.in2reg {0.000 ns }
+se::save_metric timing.setup.numPaths.in2reg {76}
+se::save_metric timing.setup.numViolatingPaths.in2reg {0}
+se::save_metric timing.setup.WNS.reg2out {2.052 ns }
+se::save_metric timing.setup.TNS.reg2out {0.000 ns }
+se::save_metric timing.setup.numPaths.reg2out {15}
+se::save_metric timing.setup.numViolatingPaths.reg2out {0}
+se::save_metric timing.setup.WNS.in2out {2.426 ns }
+se::save_metric timing.setup.TNS.in2out {0.000 ns }
+se::save_metric timing.setup.numPaths.in2out {1}
+se::save_metric timing.setup.numViolatingPaths.in2out {0}
+se::save_metric timing.setup.WNS.clkgate {4.223 ns }
+se::save_metric timing.setup.TNS.clkgate {0.000 ns }
+se::save_metric timing.setup.numPaths.clkgate {6}
+se::save_metric timing.setup.numViolatingPaths.clkgate {0}
+se::save_metric timing.DRV.maxCap.real.nets {0}
+se::save_metric timing.DRV.maxCap.real.terms {0}
+se::save_metric timing.DRV.maxCap.real.Worst {0.000}
+se::save_metric timing.DRV.maxCap.total.nets {0}
+se::save_metric timing.DRV.maxCap.total.terms {0}
+se::save_metric timing.DRV.maxTran.real.nets {0}
+se::save_metric timing.DRV.maxTran.real.terms {0}
+se::save_metric timing.DRV.maxTran.real.Worst {0.000}
+se::save_metric timing.DRV.maxTran.total.nets {0}
+se::save_metric timing.DRV.maxTran.total.terms {0}
+se::save_metric timing.DRV.maxFanout.real.nets {0}
+se::save_metric timing.DRV.maxFanout.real.terms {0}
+se::save_metric timing.DRV.maxFanout.real.Worst {0.000}
+se::save_metric timing.DRV.maxFanout.total.nets {0}
+se::save_metric timing.DRV.maxFanout.total.terms {0}
+se::save_metric design.util {10.369 %}
+se::save_metric route.overconH {0.000 %}
+se::save_metric route.overconV {0.000 %}
+se::save_metric route.overcon.total {0.000 %}
+se::save_metric route.overcon.worst {0.000 %}
+se::save_metric route.overcon.max {0.000 }
+se::save_metric cputime {0:00:07.3 }
+se::save_metric realtime {0:00:07.0 }
+se::save_metric mem {465.738 M}
+se::end_metric optDesign {-preCts}
+se::start_metric trialRoute {}
+se::save_metric trialRoute.cputime {0:00:00.0}
+se::save_metric trialRoute.realtime {0:00:00.0}
+se::save_metric trialRoute.mem {462.1M}
+se::save_metric trialRoute.meminc {0.0M}
+se::save_metric trialRoute.peakmem {0.0M}
+se::save_metric trialRoute.overCon.horizontal {0.000%}
+se::save_metric trialRoute.overCon.vertical {0.000%}
+se::save_metric trialRoute.gcellArray.columns {181}
+se::save_metric trialRoute.gcellArray.rows {137}
+se::save_metric trialRoute.maxroutelayer {6}
+se::save_metric trialRoute.wirelength.total {2.240e+04um}
+se::save_metric trialRoute.via.total {3633}
+se::save_metric trialRoute.wirelength.<M1> {0.000e+00um}
+se::save_metric trialRoute.via.<M1> {1748}
+se::save_metric trialRoute.wirelength.<M2> {7.245e+03um}
+se::save_metric trialRoute.via.<M2> {1509}
+se::save_metric trialRoute.wirelength.<M3> {1.073e+04um}
+se::save_metric trialRoute.via.<M3> {257}
+se::save_metric trialRoute.wirelength.<M4> {1.844e+03um}
+se::save_metric trialRoute.via.<M4> {87}
+se::save_metric trialRoute.wirelength.<M5> {2.433e+03um}
+se::save_metric trialRoute.via.<M5> {32}
+se::save_metric trialRoute.wirelength.<M6> {1.528e+02um}
+se::save_metric trialRoute.via.<M6> {0}
+se::end_metric trialRoute {}
+se::start_metric timeDesign {-preCts}
+se::save_metric timing.setup.WNS.all {0.307 ns }
+se::save_metric timing.setup.TNS.all {0.000 ns }
+se::save_metric timing.setup.numPaths.all {174}
+se::save_metric timing.setup.numViolatingPaths.all {0}
+se::save_metric timing.setup.WNS.reg2reg {0.307 ns }
+se::save_metric timing.setup.TNS.reg2reg {0.000 ns }
+se::save_metric timing.setup.numPaths.reg2reg {83}
+se::save_metric timing.setup.numViolatingPaths.reg2reg {0}
+se::save_metric timing.setup.WNS.in2reg {0.700 ns }
+se::save_metric timing.setup.TNS.in2reg {0.000 ns }
+se::save_metric timing.setup.numPaths.in2reg {76}
+se::save_metric timing.setup.numViolatingPaths.in2reg {0}
+se::save_metric timing.setup.WNS.reg2out {2.052 ns }
+se::save_metric timing.setup.TNS.reg2out {0.000 ns }
+se::save_metric timing.setup.numPaths.reg2out {15}
+se::save_metric timing.setup.numViolatingPaths.reg2out {0}
+se::save_metric timing.setup.WNS.in2out {2.426 ns }
+se::save_metric timing.setup.TNS.in2out {0.000 ns }
+se::save_metric timing.setup.numPaths.in2out {1}
+se::save_metric timing.setup.numViolatingPaths.in2out {0}
+se::save_metric timing.setup.WNS.clkgate {4.223 ns }
+se::save_metric timing.setup.TNS.clkgate {0.000 ns }
+se::save_metric timing.setup.numPaths.clkgate {6}
+se::save_metric timing.setup.numViolatingPaths.clkgate {0}
+se::save_metric timing.DRV.maxCap.real.nets {0}
+se::save_metric timing.DRV.maxCap.real.terms {0}
+se::save_metric timing.DRV.maxCap.real.Worst {0.000}
+se::save_metric timing.DRV.maxCap.total.nets {0}
+se::save_metric timing.DRV.maxCap.total.terms {0}
+se::save_metric timing.DRV.maxTran.real.nets {0}
+se::save_metric timing.DRV.maxTran.real.terms {0}
+se::save_metric timing.DRV.maxTran.real.Worst {0.000}
+se::save_metric timing.DRV.maxTran.total.nets {0}
+se::save_metric timing.DRV.maxTran.total.terms {0}
+se::save_metric timing.DRV.maxFanout.real.nets {0}
+se::save_metric timing.DRV.maxFanout.real.terms {0}
+se::save_metric timing.DRV.maxFanout.real.Worst {0.000}
+se::save_metric timing.DRV.maxFanout.total.nets {0}
+se::save_metric timing.DRV.maxFanout.total.terms {0}
+se::save_metric design.util {10.369 %}
+se::save_metric route.overconH {0.000 %}
+se::save_metric route.overconV {0.000 %}
+se::save_metric route.overcon.total {0.000 %}
+se::save_metric route.overcon.worst {0.000 %}
+se::save_metric route.overcon.max {0.000 }
+se::save_metric cputime {0:00:00.3 }
+se::save_metric realtime {0:00:00.0 }
+se::save_metric mem {463.480 M}
+se::end_metric timeDesign {-preCts}
+se::start_metric clockDesign {-specFile output_encounter/clock.ctstch -outDir output_encounter/clk_report -fixedInstBeforeCTS}
+se::save_metric clock.pad_clk.numBuffer {9}
+se::save_metric clock.pad_clk.areaBuffer {176.299}
+se::save_metric clock.pad_clk.maxLevel {3}
+se::save_metric clock.pad_clk.maxLatency {1337.8 ps}
+se::save_metric clock.pad_clk.minLatency {1300 ps}
+se::save_metric clock.pad_clk.maxSkew.worst {37.8 ps}
+se::save_metric clock.pad_clk.maxRiseBufferTran {156.2 ps}
+se::save_metric clock.pad_clk.maxFallBufferTran {111.1 ps}
+se::save_metric clock.pad_clk.maxRiseSinkTran {160.8 ps}
+se::save_metric clock.pad_clk.maxFallSinkTran {162.4 ps}
+se::save_metric clock.pad_clk.minRiseBufferTran {51.6 ps}
+se::save_metric clock.pad_clk.minFallBufferTran {87.1 ps}
+se::save_metric clock.pad_clk.minRiseSinkTran {94.7 ps}
+se::save_metric clock.pad_clk.minFallSinkTran {88.8 ps}
+se::save_metric clock.pad_clk.maxSkew.best {13.2 ps}
+se::save_metric cputime {0:00:05}
+se::save_metric realtime {0:00:04}
+se::save_metric mem {539.5M}
+se::end_metric clockDesign {-specFile output_encounter/clock.ctstch -outDir output_encounter/clk_report -fixedInstBeforeCTS}
+se::start_metric trialRoute {}
+se::save_metric trialRoute.cputime {0:00:00.0}
+se::save_metric trialRoute.realtime {0:00:00.0}
+se::save_metric trialRoute.mem {539.5M}
+se::save_metric trialRoute.meminc {0.0M}
+se::save_metric trialRoute.peakmem {0.0M}
+se::save_metric trialRoute.overCon.horizontal {0.000%}
+se::save_metric trialRoute.overCon.vertical {0.022%}
+se::save_metric trialRoute.gcellArray.columns {181}
+se::save_metric trialRoute.gcellArray.rows {137}
+se::save_metric trialRoute.maxroutelayer {6}
+se::save_metric trialRoute.wirelength.total {2.284e+04um}
+se::save_metric trialRoute.via.total {3742}
+se::save_metric trialRoute.wirelength.<M1> {3.960e+00um}
+se::save_metric trialRoute.via.<M1> {1766}
+se::save_metric trialRoute.wirelength.<M2> {6.577e+03um}
+se::save_metric trialRoute.via.<M2> {1522}
+se::save_metric trialRoute.wirelength.<M3> {1.095e+04um}
+se::save_metric trialRoute.via.<M3> {337}
+se::save_metric trialRoute.wirelength.<M4> {2.808e+03um}
+se::save_metric trialRoute.via.<M4> {86}
+se::save_metric trialRoute.wirelength.<M5> {2.351e+03um}
+se::save_metric trialRoute.via.<M5> {31}
+se::save_metric trialRoute.wirelength.<M6> {1.516e+02um}
+se::save_metric trialRoute.via.<M6> {0}
+se::end_metric trialRoute {}
+se::start_metric timeDesign {-postCts}
+se::save_metric timing.setup.WNS.all {0.326 ns }
+se::save_metric timing.setup.TNS.all {0.000 ns }
+se::save_metric timing.setup.numPaths.all {174}
+se::save_metric timing.setup.numViolatingPaths.all {0}
+se::save_metric timing.setup.WNS.reg2reg {0.326 ns }
+se::save_metric timing.setup.TNS.reg2reg {0.000 ns }
+se::save_metric timing.setup.numPaths.reg2reg {83}
+se::save_metric timing.setup.numViolatingPaths.reg2reg {0}
+se::save_metric timing.setup.WNS.in2reg {1.630 ns }
+se::save_metric timing.setup.TNS.in2reg {0.000 ns }
+se::save_metric timing.setup.numPaths.in2reg {76}
+se::save_metric timing.setup.numViolatingPaths.in2reg {0}
+se::save_metric timing.setup.WNS.reg2out {0.741 ns }
+se::save_metric timing.setup.TNS.reg2out {0.000 ns }
+se::save_metric timing.setup.numPaths.reg2out {15}
+se::save_metric timing.setup.numViolatingPaths.reg2out {0}
+se::save_metric timing.setup.WNS.in2out {2.441 ns }
+se::save_metric timing.setup.TNS.in2out {0.000 ns }
+se::save_metric timing.setup.numPaths.in2out {1}
+se::save_metric timing.setup.numViolatingPaths.in2out {0}
+se::save_metric timing.setup.WNS.clkgate {4.257 ns }
+se::save_metric timing.setup.TNS.clkgate {0.000 ns }
+se::save_metric timing.setup.numPaths.clkgate {6}
+se::save_metric timing.setup.numViolatingPaths.clkgate {0}
+se::save_metric timing.DRV.maxCap.real.nets {0}
+se::save_metric timing.DRV.maxCap.real.terms {0}
+se::save_metric timing.DRV.maxCap.real.Worst {0.000}
+se::save_metric timing.DRV.maxCap.total.nets {0}
+se::save_metric timing.DRV.maxCap.total.terms {0}
+se::save_metric timing.DRV.maxTran.real.nets {0}
+se::save_metric timing.DRV.maxTran.real.terms {0}
+se::save_metric timing.DRV.maxTran.real.Worst {0.000}
+se::save_metric timing.DRV.maxTran.total.nets {0}
+se::save_metric timing.DRV.maxTran.total.terms {0}
+se::save_metric timing.DRV.maxFanout.real.nets {0}
+se::save_metric timing.DRV.maxFanout.real.terms {0}
+se::save_metric timing.DRV.maxFanout.real.Worst {0.000}
+se::save_metric timing.DRV.maxFanout.total.nets {0}
+se::save_metric timing.DRV.maxFanout.total.terms {0}
+se::save_metric design.util {10.544 %}
+se::save_metric route.overconH {0.000 %}
+se::save_metric route.overconV {0.022 %}
+se::save_metric route.overcon.total {0.000 %}
+se::save_metric route.overcon.worst {0.000 %}
+se::save_metric route.overcon.max {0.000 }
+se::save_metric cputime {0:00:00.4 }
+se::save_metric realtime {0:00:00.0 }
+se::save_metric mem {522.172 M}
+se::end_metric timeDesign {-postCts}
+se::start_metric trialRoute {}
+se::save_metric trialRoute.cputime {0:00:00.0}
+se::save_metric trialRoute.realtime {0:00:00.0}
+se::save_metric trialRoute.mem {514.0M}
+se::save_metric trialRoute.meminc {0.0M}
+se::save_metric trialRoute.peakmem {0.0M}
+se::save_metric trialRoute.overCon.horizontal {0.000%}
+se::save_metric trialRoute.overCon.vertical {0.022%}
+se::save_metric trialRoute.gcellArray.columns {181}
+se::save_metric trialRoute.gcellArray.rows {137}
+se::save_metric trialRoute.maxroutelayer {6}
+se::save_metric trialRoute.wirelength.total {2.284e+04um}
+se::save_metric trialRoute.via.total {3742}
+se::save_metric trialRoute.wirelength.<M1> {3.960e+00um}
+se::save_metric trialRoute.via.<M1> {1766}
+se::save_metric trialRoute.wirelength.<M2> {6.577e+03um}
+se::save_metric trialRoute.via.<M2> {1522}
+se::save_metric trialRoute.wirelength.<M3> {1.095e+04um}
+se::save_metric trialRoute.via.<M3> {337}
+se::save_metric trialRoute.wirelength.<M4> {2.808e+03um}
+se::save_metric trialRoute.via.<M4> {86}
+se::save_metric trialRoute.wirelength.<M5> {2.351e+03um}
+se::save_metric trialRoute.via.<M5> {31}
+se::save_metric trialRoute.wirelength.<M6> {1.516e+02um}
+se::save_metric trialRoute.via.<M6> {0}
+se::end_metric trialRoute {}
+se::start_metric timeDesign {-postCts -hold}
+se::save_metric timing.hold.WNS.all {0.026 ns }
+se::save_metric timing.hold.TNS.all {0.000 ns }
+se::save_metric timing.hold.numPaths.all {174}
+se::save_metric timing.hold.numViolatingPaths.all {0}
+se::save_metric timing.hold.WNS.reg2reg {0.026 ns }
+se::save_metric timing.hold.TNS.reg2reg {0.000 ns }
+se::save_metric timing.hold.numPaths.reg2reg {83}
+se::save_metric timing.hold.numViolatingPaths.reg2reg {0}
+se::save_metric timing.hold.WNS.in2reg {1.174 ns }
+se::save_metric timing.hold.TNS.in2reg {0.000 ns }
+se::save_metric timing.hold.numPaths.in2reg {76}
+se::save_metric timing.hold.numViolatingPaths.in2reg {0}
+se::save_metric timing.hold.WNS.reg2out {4.883 ns }
+se::save_metric timing.hold.TNS.reg2out {0.000 ns }
+se::save_metric timing.hold.numPaths.reg2out {15}
+se::save_metric timing.hold.numViolatingPaths.reg2out {0}
+se::save_metric timing.hold.WNS.in2out {6.443 ns }
+se::save_metric timing.hold.TNS.in2out {0.000 ns }
+se::save_metric timing.hold.numPaths.in2out {1}
+se::save_metric timing.hold.numViolatingPaths.in2out {0}
+se::save_metric timing.hold.WNS.clkgate {0.145 ns }
+se::save_metric timing.hold.TNS.clkgate {0.000 ns }
+se::save_metric timing.hold.numPaths.clkgate {6}
+se::save_metric timing.hold.numViolatingPaths.clkgate {0}
+se::save_metric design.util {10.544 %}
+se::save_metric route.overconH {0.000 %}
+se::save_metric route.overconV {0.022 %}
+se::save_metric route.overcon.total {0.000 %}
+se::save_metric route.overcon.worst {0.000 %}
+se::save_metric route.overcon.max {0.000 }
+se::save_metric cputime {0:00:00.4 }
+se::save_metric realtime {0:00:00.0 }
+se::save_metric mem {522.555 M}
+se::end_metric timeDesign {-postCts -hold}
+se::start_metric trialRoute {}
+se::save_metric trialRoute.cputime {0:00:00.0}
+se::save_metric trialRoute.realtime {0:00:00.0}
+se::save_metric trialRoute.mem {523.0M}
+se::save_metric trialRoute.meminc {0.0M}
+se::save_metric trialRoute.peakmem {0.0M}
+se::save_metric trialRoute.overCon.horizontal {0.000%}
+se::save_metric trialRoute.overCon.vertical {0.022%}
+se::save_metric trialRoute.gcellArray.columns {181}
+se::save_metric trialRoute.gcellArray.rows {137}
+se::save_metric trialRoute.maxroutelayer {6}
+se::save_metric trialRoute.wirelength.total {2.284e+04um}
+se::save_metric trialRoute.via.total {3742}
+se::save_metric trialRoute.wirelength.<M1> {3.960e+00um}
+se::save_metric trialRoute.via.<M1> {1766}
+se::save_metric trialRoute.wirelength.<M2> {6.577e+03um}
+se::save_metric trialRoute.via.<M2> {1522}
+se::save_metric trialRoute.wirelength.<M3> {1.095e+04um}
+se::save_metric trialRoute.via.<M3> {337}
+se::save_metric trialRoute.wirelength.<M4> {2.808e+03um}
+se::save_metric trialRoute.via.<M4> {86}
+se::save_metric trialRoute.wirelength.<M5> {2.351e+03um}
+se::save_metric trialRoute.via.<M5> {31}
+se::save_metric trialRoute.wirelength.<M6> {1.516e+02um}
+se::save_metric trialRoute.via.<M6> {0}
+se::end_metric trialRoute {}
+se::start_metric trialRoute {}
+se::save_metric trialRoute.cputime {0:00:00.1}
+se::save_metric trialRoute.realtime {0:00:00.0}
+se::save_metric trialRoute.mem {559.6M}
+se::save_metric trialRoute.meminc {0.0M}
+se::save_metric trialRoute.peakmem {565.7M}
+se::save_metric trialRoute.overCon.horizontal {0.000%}
+se::save_metric trialRoute.overCon.vertical {0.022%}
+se::save_metric trialRoute.gcellArray.columns {181}
+se::save_metric trialRoute.gcellArray.rows {137}
+se::save_metric trialRoute.maxroutelayer {6}
+se::save_metric trialRoute.wirelength.total {2.287e+04um}
+se::save_metric trialRoute.via.total {3742}
+se::save_metric trialRoute.wirelength.<M1> {3.960e+00um}
+se::save_metric trialRoute.via.<M1> {1766}
+se::save_metric trialRoute.wirelength.<M2> {6.600e+03um}
+se::save_metric trialRoute.via.<M2> {1525}
+se::save_metric trialRoute.wirelength.<M3> {1.097e+04um}
+se::save_metric trialRoute.via.<M3> {334}
+se::save_metric trialRoute.wirelength.<M4> {2.793e+03um}
+se::save_metric trialRoute.via.<M4> {86}
+se::save_metric trialRoute.wirelength.<M5> {2.349e+03um}
+se::save_metric trialRoute.via.<M5> {31}
+se::save_metric trialRoute.wirelength.<M6> {1.516e+02um}
+se::save_metric trialRoute.via.<M6> {0}
+se::end_metric trialRoute {}
+se::start_metric optDesign {-postCts}
+se::save_metric timing.setup.WNS.all {0.126 ns }
+se::save_metric timing.setup.TNS.all {0.000 ns }
+se::save_metric timing.setup.numPaths.all {174}
+se::save_metric timing.setup.numViolatingPaths.all {0}
+se::save_metric timing.setup.WNS.reg2reg {0.126 ns }
+se::save_metric timing.setup.TNS.reg2reg {0.000 ns }
+se::save_metric timing.setup.numPaths.reg2reg {83}
+se::save_metric timing.setup.numViolatingPaths.reg2reg {0}
+se::save_metric timing.setup.WNS.in2reg {1.140 ns }
+se::save_metric timing.setup.TNS.in2reg {0.000 ns }
+se::save_metric timing.setup.numPaths.in2reg {76}
+se::save_metric timing.setup.numViolatingPaths.in2reg {0}
+se::save_metric timing.setup.WNS.reg2out {0.127 ns }
+se::save_metric timing.setup.TNS.reg2out {0.000 ns }
+se::save_metric timing.setup.numPaths.reg2out {15}
+se::save_metric timing.setup.numViolatingPaths.reg2out {0}
+se::save_metric timing.setup.WNS.in2out {0.832 ns }
+se::save_metric timing.setup.TNS.in2out {0.000 ns }
+se::save_metric timing.setup.numPaths.in2out {1}
+se::save_metric timing.setup.numViolatingPaths.in2out {0}
+se::save_metric timing.setup.WNS.clkgate {4.257 ns }
+se::save_metric timing.setup.TNS.clkgate {0.000 ns }
+se::save_metric timing.setup.numPaths.clkgate {6}
+se::save_metric timing.setup.numViolatingPaths.clkgate {0}
+se::save_metric timing.DRV.maxCap.real.nets {0}
+se::save_metric timing.DRV.maxCap.real.terms {0}
+se::save_metric timing.DRV.maxCap.real.Worst {0.000}
+se::save_metric timing.DRV.maxCap.total.nets {0}
+se::save_metric timing.DRV.maxCap.total.terms {0}
+se::save_metric timing.DRV.maxTran.real.nets {0}
+se::save_metric timing.DRV.maxTran.real.terms {0}
+se::save_metric timing.DRV.maxTran.real.Worst {0.000}
+se::save_metric timing.DRV.maxTran.total.nets {0}
+se::save_metric timing.DRV.maxTran.total.terms {0}
+se::save_metric timing.DRV.maxFanout.real.nets {0}
+se::save_metric timing.DRV.maxFanout.real.terms {0}
+se::save_metric timing.DRV.maxFanout.real.Worst {0.000}
+se::save_metric timing.DRV.maxFanout.total.nets {0}
+se::save_metric timing.DRV.maxFanout.total.terms {0}
+se::save_metric design.util {10.528 %}
+se::save_metric route.overconH {0.000 %}
+se::save_metric route.overconV {0.022 %}
+se::save_metric route.overcon.total {0.000 %}
+se::save_metric route.overcon.worst {0.000 %}
+se::save_metric route.overcon.max {0.000 }
+se::save_metric cputime {0:00:02.5 }
+se::save_metric realtime {0:00:02.0 }
+se::save_metric mem {563.945 M}
+se::end_metric optDesign {-postCts}
+se::start_metric trialRoute {}
+se::save_metric trialRoute.cputime {0:00:00.0}
+se::save_metric trialRoute.realtime {0:00:00.0}
+se::save_metric trialRoute.mem {564.4M}
+se::save_metric trialRoute.meminc {0.0M}
+se::save_metric trialRoute.peakmem {0.0M}
+se::save_metric trialRoute.overCon.horizontal {0.000%}
+se::save_metric trialRoute.overCon.vertical {0.022%}
+se::save_metric trialRoute.gcellArray.columns {181}
+se::save_metric trialRoute.gcellArray.rows {137}
+se::save_metric trialRoute.maxroutelayer {6}
+se::save_metric trialRoute.wirelength.total {2.287e+04um}
+se::save_metric trialRoute.via.total {3742}
+se::save_metric trialRoute.wirelength.<M1> {3.960e+00um}
+se::save_metric trialRoute.via.<M1> {1766}
+se::save_metric trialRoute.wirelength.<M2> {6.600e+03um}
+se::save_metric trialRoute.via.<M2> {1525}
+se::save_metric trialRoute.wirelength.<M3> {1.097e+04um}
+se::save_metric trialRoute.via.<M3> {334}
+se::save_metric trialRoute.wirelength.<M4> {2.793e+03um}
+se::save_metric trialRoute.via.<M4> {86}
+se::save_metric trialRoute.wirelength.<M5> {2.349e+03um}
+se::save_metric trialRoute.via.<M5> {31}
+se::save_metric trialRoute.wirelength.<M6> {1.516e+02um}
+se::save_metric trialRoute.via.<M6> {0}
+se::end_metric trialRoute {}
+se::start_metric optDesign {-postCts -hold}
+se::save_metric timing.setup.WNS.all {0.126 ns }
+se::save_metric timing.setup.TNS.all {0.000 ns }
+se::save_metric timing.setup.numPaths.all {174}
+se::save_metric timing.setup.numViolatingPaths.all {0}
+se::save_metric timing.setup.WNS.reg2reg {0.126 ns }
+se::save_metric timing.setup.TNS.reg2reg {0.000 ns }
+se::save_metric timing.setup.numPaths.reg2reg {83}
+se::save_metric timing.setup.numViolatingPaths.reg2reg {0}
+se::save_metric timing.setup.WNS.in2reg {1.140 ns }
+se::save_metric timing.setup.TNS.in2reg {0.000 ns }
+se::save_metric timing.setup.numPaths.in2reg {76}
+se::save_metric timing.setup.numViolatingPaths.in2reg {0}
+se::save_metric timing.setup.WNS.reg2out {0.127 ns }
+se::save_metric timing.setup.TNS.reg2out {0.000 ns }
+se::save_metric timing.setup.numPaths.reg2out {15}
+se::save_metric timing.setup.numViolatingPaths.reg2out {0}
+se::save_metric timing.setup.WNS.in2out {0.831 ns }
+se::save_metric timing.setup.TNS.in2out {0.000 ns }
+se::save_metric timing.setup.numPaths.in2out {1}
+se::save_metric timing.setup.numViolatingPaths.in2out {0}
+se::save_metric timing.setup.WNS.clkgate {4.257 ns }
+se::save_metric timing.setup.TNS.clkgate {0.000 ns }
+se::save_metric timing.setup.numPaths.clkgate {6}
+se::save_metric timing.setup.numViolatingPaths.clkgate {0}
+se::save_metric timing.hold.WNS.all {0.035 ns }
+se::save_metric timing.hold.TNS.all {0.000 ns }
+se::save_metric timing.hold.numPaths.all {174}
+se::save_metric timing.hold.numViolatingPaths.all {0}
+se::save_metric timing.hold.WNS.reg2reg {0.035 ns }
+se::save_metric timing.hold.TNS.reg2reg {0.000 ns }
+se::save_metric timing.hold.numPaths.reg2reg {83}
+se::save_metric timing.hold.numViolatingPaths.reg2reg {0}
+se::save_metric timing.hold.WNS.in2reg {1.174 ns }
+se::save_metric timing.hold.TNS.in2reg {0.000 ns }
+se::save_metric timing.hold.numPaths.in2reg {76}
+se::save_metric timing.hold.numViolatingPaths.in2reg {0}
+se::save_metric timing.hold.WNS.reg2out {4.883 ns }
+se::save_metric timing.hold.TNS.reg2out {0.000 ns }
+se::save_metric timing.hold.numPaths.reg2out {15}
+se::save_metric timing.hold.numViolatingPaths.reg2out {0}
+se::save_metric timing.hold.WNS.in2out {6.770 ns }
+se::save_metric timing.hold.TNS.in2out {0.000 ns }
+se::save_metric timing.hold.numPaths.in2out {1}
+se::save_metric timing.hold.numViolatingPaths.in2out {0}
+se::save_metric timing.hold.WNS.clkgate {0.145 ns }
+se::save_metric timing.hold.TNS.clkgate {0.000 ns }
+se::save_metric timing.hold.numPaths.clkgate {6}
+se::save_metric timing.hold.numViolatingPaths.clkgate {0}
+se::save_metric timing.DRV.maxCap.real.nets {0}
+se::save_metric timing.DRV.maxCap.real.terms {0}
+se::save_metric timing.DRV.maxCap.real.Worst {0.000}
+se::save_metric timing.DRV.maxCap.total.nets {0}
+se::save_metric timing.DRV.maxCap.total.terms {0}
+se::save_metric timing.DRV.maxTran.real.nets {0}
+se::save_metric timing.DRV.maxTran.real.terms {0}
+se::save_metric timing.DRV.maxTran.real.Worst {0.000}
+se::save_metric timing.DRV.maxTran.total.nets {0}
+se::save_metric timing.DRV.maxTran.total.terms {0}
+se::save_metric timing.DRV.maxFanout.real.nets {0}
+se::save_metric timing.DRV.maxFanout.real.terms {0}
+se::save_metric timing.DRV.maxFanout.real.Worst {0.000}
+se::save_metric timing.DRV.maxFanout.total.nets {0}
+se::save_metric timing.DRV.maxFanout.total.terms {0}
+se::save_metric design.util {10.528 %}
+se::save_metric route.overconH {0.000 %}
+se::save_metric route.overconV {0.022 %}
+se::save_metric route.overcon.total {0.000 %}
+se::save_metric route.overcon.worst {0.000 %}
+se::save_metric route.overcon.max {0.000 }
+se::save_metric cputime {0:00:01.5 }
+se::save_metric realtime {0:00:01.0 }
+se::save_metric mem {528.207 M}
+se::end_metric optDesign {-postCts -hold}
+se::start_metric trialRoute {}
+se::save_metric trialRoute.cputime {0:00:00.0}
+se::save_metric trialRoute.realtime {0:00:00.0}
+se::save_metric trialRoute.mem {526.2M}
+se::save_metric trialRoute.meminc {0.0M}
+se::save_metric trialRoute.peakmem {0.0M}
+se::save_metric trialRoute.overCon.horizontal {0.000%}
+se::save_metric trialRoute.overCon.vertical {0.022%}
+se::save_metric trialRoute.gcellArray.columns {181}
+se::save_metric trialRoute.gcellArray.rows {137}
+se::save_metric trialRoute.maxroutelayer {6}
+se::save_metric trialRoute.wirelength.total {2.287e+04um}
+se::save_metric trialRoute.via.total {3742}
+se::save_metric trialRoute.wirelength.<M1> {3.960e+00um}
+se::save_metric trialRoute.via.<M1> {1766}
+se::save_metric trialRoute.wirelength.<M2> {6.600e+03um}
+se::save_metric trialRoute.via.<M2> {1525}
+se::save_metric trialRoute.wirelength.<M3> {1.097e+04um}
+se::save_metric trialRoute.via.<M3> {334}
+se::save_metric trialRoute.wirelength.<M4> {2.793e+03um}
+se::save_metric trialRoute.via.<M4> {86}
+se::save_metric trialRoute.wirelength.<M5> {2.349e+03um}
+se::save_metric trialRoute.via.<M5> {31}
+se::save_metric trialRoute.wirelength.<M6> {1.516e+02um}
+se::save_metric trialRoute.via.<M6> {0}
+se::end_metric trialRoute {}
+se::start_metric timeDesign {-postCts}
+se::save_metric timing.setup.WNS.all {0.126 ns }
+se::save_metric timing.setup.TNS.all {0.000 ns }
+se::save_metric timing.setup.numPaths.all {174}
+se::save_metric timing.setup.numViolatingPaths.all {0}
+se::save_metric timing.setup.WNS.reg2reg {0.126 ns }
+se::save_metric timing.setup.TNS.reg2reg {0.000 ns }
+se::save_metric timing.setup.numPaths.reg2reg {83}
+se::save_metric timing.setup.numViolatingPaths.reg2reg {0}
+se::save_metric timing.setup.WNS.in2reg {1.140 ns }
+se::save_metric timing.setup.TNS.in2reg {0.000 ns }
+se::save_metric timing.setup.numPaths.in2reg {76}
+se::save_metric timing.setup.numViolatingPaths.in2reg {0}
+se::save_metric timing.setup.WNS.reg2out {0.127 ns }
+se::save_metric timing.setup.TNS.reg2out {0.000 ns }
+se::save_metric timing.setup.numPaths.reg2out {15}
+se::save_metric timing.setup.numViolatingPaths.reg2out {0}
+se::save_metric timing.setup.WNS.in2out {0.831 ns }
+se::save_metric timing.setup.TNS.in2out {0.000 ns }
+se::save_metric timing.setup.numPaths.in2out {1}
+se::save_metric timing.setup.numViolatingPaths.in2out {0}
+se::save_metric timing.setup.WNS.clkgate {4.257 ns }
+se::save_metric timing.setup.TNS.clkgate {0.000 ns }
+se::save_metric timing.setup.numPaths.clkgate {6}
+se::save_metric timing.setup.numViolatingPaths.clkgate {0}
+se::save_metric timing.DRV.maxCap.real.nets {0}
+se::save_metric timing.DRV.maxCap.real.terms {0}
+se::save_metric timing.DRV.maxCap.real.Worst {0.000}
+se::save_metric timing.DRV.maxCap.total.nets {0}
+se::save_metric timing.DRV.maxCap.total.terms {0}
+se::save_metric timing.DRV.maxTran.real.nets {0}
+se::save_metric timing.DRV.maxTran.real.terms {0}
+se::save_metric timing.DRV.maxTran.real.Worst {0.000}
+se::save_metric timing.DRV.maxTran.total.nets {0}
+se::save_metric timing.DRV.maxTran.total.terms {0}
+se::save_metric timing.DRV.maxFanout.real.nets {0}
+se::save_metric timing.DRV.maxFanout.real.terms {0}
+se::save_metric timing.DRV.maxFanout.real.Worst {0.000}
+se::save_metric timing.DRV.maxFanout.total.nets {0}
+se::save_metric timing.DRV.maxFanout.total.terms {0}
+se::save_metric design.util {10.528 %}
+se::save_metric route.overconH {0.000 %}
+se::save_metric route.overconV {0.022 %}
+se::save_metric route.overcon.total {0.000 %}
+se::save_metric route.overcon.worst {0.000 %}
+se::save_metric route.overcon.max {0.000 }
+se::save_metric cputime {0:00:00.4 }
+se::save_metric realtime {0:00:00.0 }
+se::save_metric mem {535.871 M}
+se::end_metric timeDesign {-postCts}
+se::start_metric trialRoute {}
+se::save_metric trialRoute.cputime {0:00:00.0}
+se::save_metric trialRoute.realtime {0:00:00.0}
+se::save_metric trialRoute.mem {526.2M}
+se::save_metric trialRoute.meminc {0.0M}
+se::save_metric trialRoute.peakmem {0.0M}
+se::save_metric trialRoute.overCon.horizontal {0.000%}
+se::save_metric trialRoute.overCon.vertical {0.022%}
+se::save_metric trialRoute.gcellArray.columns {181}
+se::save_metric trialRoute.gcellArray.rows {137}
+se::save_metric trialRoute.maxroutelayer {6}
+se::save_metric trialRoute.wirelength.total {2.287e+04um}
+se::save_metric trialRoute.via.total {3742}
+se::save_metric trialRoute.wirelength.<M1> {3.960e+00um}
+se::save_metric trialRoute.via.<M1> {1766}
+se::save_metric trialRoute.wirelength.<M2> {6.600e+03um}
+se::save_metric trialRoute.via.<M2> {1525}
+se::save_metric trialRoute.wirelength.<M3> {1.097e+04um}
+se::save_metric trialRoute.via.<M3> {334}
+se::save_metric trialRoute.wirelength.<M4> {2.793e+03um}
+se::save_metric trialRoute.via.<M4> {86}
+se::save_metric trialRoute.wirelength.<M5> {2.349e+03um}
+se::save_metric trialRoute.via.<M5> {31}
+se::save_metric trialRoute.wirelength.<M6> {1.516e+02um}
+se::save_metric trialRoute.via.<M6> {0}
+se::end_metric trialRoute {}
+se::start_metric timeDesign {-postCts -hold}
+se::save_metric timing.hold.WNS.all {0.035 ns }
+se::save_metric timing.hold.TNS.all {0.000 ns }
+se::save_metric timing.hold.numPaths.all {174}
+se::save_metric timing.hold.numViolatingPaths.all {0}
+se::save_metric timing.hold.WNS.reg2reg {0.035 ns }
+se::save_metric timing.hold.TNS.reg2reg {0.000 ns }
+se::save_metric timing.hold.numPaths.reg2reg {83}
+se::save_metric timing.hold.numViolatingPaths.reg2reg {0}
+se::save_metric timing.hold.WNS.in2reg {1.174 ns }
+se::save_metric timing.hold.TNS.in2reg {0.000 ns }
+se::save_metric timing.hold.numPaths.in2reg {76}
+se::save_metric timing.hold.numViolatingPaths.in2reg {0}
+se::save_metric timing.hold.WNS.reg2out {4.883 ns }
+se::save_metric timing.hold.TNS.reg2out {0.000 ns }
+se::save_metric timing.hold.numPaths.reg2out {15}
+se::save_metric timing.hold.numViolatingPaths.reg2out {0}
+se::save_metric timing.hold.WNS.in2out {6.770 ns }
+se::save_metric timing.hold.TNS.in2out {0.000 ns }
+se::save_metric timing.hold.numPaths.in2out {1}
+se::save_metric timing.hold.numViolatingPaths.in2out {0}
+se::save_metric timing.hold.WNS.clkgate {0.145 ns }
+se::save_metric timing.hold.TNS.clkgate {0.000 ns }
+se::save_metric timing.hold.numPaths.clkgate {6}
+se::save_metric timing.hold.numViolatingPaths.clkgate {0}
+se::save_metric design.util {10.528 %}
+se::save_metric route.overconH {0.000 %}
+se::save_metric route.overconV {0.022 %}
+se::save_metric route.overcon.total {0.000 %}
+se::save_metric route.overcon.worst {0.000 %}
+se::save_metric route.overcon.max {0.000 }
+se::save_metric cputime {0:00:00.3 }
+se::save_metric realtime {0:00:00.0 }
+se::save_metric mem {535.871 M}
+se::end_metric timeDesign {-postCts -hold}
+se::start_metric reportClockTree {-postRoute -report output_encounter/reports/03_clock_tree_postCTS.rpt}
+se::save_metric clock.pad_clk.numBuffer {9}
+se::save_metric clock.pad_clk.areaBuffer {176.299}
+se::save_metric clock.pad_clk.maxLevel {3}
+se::save_metric clock.pad_clk.maxLatency {1361.1 ps}
+se::save_metric clock.pad_clk.minLatency {1323.3 ps}
+se::save_metric clock.pad_clk.maxSkew.worst {37.8 ps}
+se::save_metric clock.pad_clk.maxRiseBufferTran {156.2 ps}
+se::save_metric clock.pad_clk.maxFallBufferTran {111.1 ps}
+se::save_metric clock.pad_clk.maxRiseSinkTran {160.8 ps}
+se::save_metric clock.pad_clk.maxFallSinkTran {162.4 ps}
+se::save_metric clock.pad_clk.minRiseBufferTran {52.1 ps}
+se::save_metric clock.pad_clk.minFallBufferTran {86.3 ps}
+se::save_metric clock.pad_clk.minRiseSinkTran {94.7 ps}
+se::save_metric clock.pad_clk.minFallSinkTran {88.8 ps}
+se::save_metric clock.pad_clk.maxSkew.best {13 ps}
+se::end_metric reportClockTree {-postRoute -report output_encounter/reports/03_clock_tree_postCTS.rpt}
+se::start_metric trialRoute {}
+se::save_metric trialRoute.cputime {0:00:00.1}
+se::save_metric trialRoute.realtime {0:00:00.0}
+se::save_metric trialRoute.mem {561.2M}
+se::save_metric trialRoute.meminc {0.0M}
+se::save_metric trialRoute.peakmem {565.2M}
+se::save_metric trialRoute.overCon.horizontal {0.000%}
+se::save_metric trialRoute.overCon.vertical {0.022%}
+se::save_metric trialRoute.gcellArray.columns {181}
+se::save_metric trialRoute.gcellArray.rows {137}
+se::save_metric trialRoute.maxroutelayer {6}
+se::save_metric trialRoute.wirelength.total {2.288e+04um}
+se::save_metric trialRoute.via.total {3742}
+se::save_metric trialRoute.wirelength.<M1> {4.620e+00um}
+se::save_metric trialRoute.via.<M1> {1766}
+se::save_metric trialRoute.wirelength.<M2> {6.606e+03um}
+se::save_metric trialRoute.via.<M2> {1525}
+se::save_metric trialRoute.wirelength.<M3> {1.097e+04um}
+se::save_metric trialRoute.via.<M3> {334}
+se::save_metric trialRoute.wirelength.<M4> {2.797e+03um}
+se::save_metric trialRoute.via.<M4> {86}
+se::save_metric trialRoute.wirelength.<M5> {2.351e+03um}
+se::save_metric trialRoute.via.<M5> {31}
+se::save_metric trialRoute.wirelength.<M6> {1.516e+02um}
+se::save_metric trialRoute.via.<M6> {0}
+se::end_metric trialRoute {}
+se::start_metric timeDesign {-postRoute}
+se::save_metric timing.setup.WNS.all {0.090 ns }
+se::save_metric timing.setup.TNS.all {0.000 ns }
+se::save_metric timing.setup.numPaths.all {174}
+se::save_metric timing.setup.numViolatingPaths.all {0}
+se::save_metric timing.setup.WNS.reg2reg {0.090 ns }
+se::save_metric timing.setup.TNS.reg2reg {0.000 ns }
+se::save_metric timing.setup.numPaths.reg2reg {83}
+se::save_metric timing.setup.numViolatingPaths.reg2reg {0}
+se::save_metric timing.setup.WNS.in2reg {1.105 ns }
+se::save_metric timing.setup.TNS.in2reg {0.000 ns }
+se::save_metric timing.setup.numPaths.in2reg {76}
+se::save_metric timing.setup.numViolatingPaths.in2reg {0}
+se::save_metric timing.setup.WNS.reg2out {1.222 ns }
+se::save_metric timing.setup.TNS.reg2out {0.000 ns }
+se::save_metric timing.setup.numPaths.reg2out {15}
+se::save_metric timing.setup.numViolatingPaths.reg2out {0}
+se::save_metric timing.setup.WNS.in2out {1.932 ns }
+se::save_metric timing.setup.TNS.in2out {0.000 ns }
+se::save_metric timing.setup.numPaths.in2out {1}
+se::save_metric timing.setup.numViolatingPaths.in2out {0}
+se::save_metric timing.setup.WNS.clkgate {4.350 ns }
+se::save_metric timing.setup.TNS.clkgate {0.000 ns }
+se::save_metric timing.setup.numPaths.clkgate {6}
+se::save_metric timing.setup.numViolatingPaths.clkgate {0}
+se::save_metric timing.DRV.maxCap.real.nets {0}
+se::save_metric timing.DRV.maxCap.real.terms {0}
+se::save_metric timing.DRV.maxCap.real.Worst {0.000}
+se::save_metric timing.DRV.maxCap.total.nets {0}
+se::save_metric timing.DRV.maxCap.total.terms {0}
+se::save_metric timing.DRV.maxTran.real.nets {0}
+se::save_metric timing.DRV.maxTran.real.terms {0}
+se::save_metric timing.DRV.maxTran.real.Worst {0.000}
+se::save_metric timing.DRV.maxTran.total.nets {0}
+se::save_metric timing.DRV.maxTran.total.terms {0}
+se::save_metric timing.DRV.maxFanout.real.nets {0}
+se::save_metric timing.DRV.maxFanout.real.terms {0}
+se::save_metric timing.DRV.maxFanout.real.Worst {0.000}
+se::save_metric timing.DRV.maxFanout.total.nets {0}
+se::save_metric timing.DRV.maxFanout.total.terms {0}
+se::save_metric design.util {10.528 %}
+se::save_metric cputime {0:00:00.2 }
+se::save_metric realtime {0:00:00.0 }
+se::save_metric mem {594.676 M}
+se::end_metric timeDesign {-postRoute}
+se::start_metric timeDesign {-postRoute -hold}
+se::save_metric timing.hold.WNS.all {0.033 ns }
+se::save_metric timing.hold.TNS.all {0.000 ns }
+se::save_metric timing.hold.numPaths.all {174}
+se::save_metric timing.hold.numViolatingPaths.all {0}
+se::save_metric timing.hold.WNS.reg2reg {0.033 ns }
+se::save_metric timing.hold.TNS.reg2reg {0.000 ns }
+se::save_metric timing.hold.numPaths.reg2reg {83}
+se::save_metric timing.hold.numViolatingPaths.reg2reg {0}
+se::save_metric timing.hold.WNS.in2reg {1.153 ns }
+se::save_metric timing.hold.TNS.in2reg {0.000 ns }
+se::save_metric timing.hold.numPaths.in2reg {76}
+se::save_metric timing.hold.numViolatingPaths.in2reg {0}
+se::save_metric timing.hold.WNS.reg2out {4.937 ns }
+se::save_metric timing.hold.TNS.reg2out {0.000 ns }
+se::save_metric timing.hold.numPaths.reg2out {15}
+se::save_metric timing.hold.numViolatingPaths.reg2out {0}
+se::save_metric timing.hold.WNS.in2out {6.793 ns }
+se::save_metric timing.hold.TNS.in2out {0.000 ns }
+se::save_metric timing.hold.numPaths.in2out {1}
+se::save_metric timing.hold.numViolatingPaths.in2out {0}
+se::save_metric timing.hold.WNS.clkgate {0.134 ns }
+se::save_metric timing.hold.TNS.clkgate {0.000 ns }
+se::save_metric timing.hold.numPaths.clkgate {6}
+se::save_metric timing.hold.numViolatingPaths.clkgate {0}
+se::save_metric design.util {10.528 %}
+se::save_metric cputime {0:00:00.1 }
+se::save_metric realtime {0:00:00.0 }
+se::save_metric mem {595.059 M}
+se::end_metric timeDesign {-postRoute -hold}
+se::start_metric optDesign {-postRoute}
+se::save_metric timing.setup.WNS.all {0.090 ns }
+se::save_metric timing.setup.TNS.all {0.000 ns }
+se::save_metric timing.setup.numPaths.all {174}
+se::save_metric timing.setup.numViolatingPaths.all {0}
+se::save_metric timing.setup.WNS.reg2reg {0.090 ns }
+se::save_metric timing.setup.TNS.reg2reg {0.000 ns }
+se::save_metric timing.setup.numPaths.reg2reg {83}
+se::save_metric timing.setup.numViolatingPaths.reg2reg {0}
+se::save_metric timing.setup.WNS.in2reg {1.105 ns }
+se::save_metric timing.setup.TNS.in2reg {0.000 ns }
+se::save_metric timing.setup.numPaths.in2reg {76}
+se::save_metric timing.setup.numViolatingPaths.in2reg {0}
+se::save_metric timing.setup.WNS.reg2out {1.222 ns }
+se::save_metric timing.setup.TNS.reg2out {0.000 ns }
+se::save_metric timing.setup.numPaths.reg2out {15}
+se::save_metric timing.setup.numViolatingPaths.reg2out {0}
+se::save_metric timing.setup.WNS.in2out {1.932 ns }
+se::save_metric timing.setup.TNS.in2out {0.000 ns }
+se::save_metric timing.setup.numPaths.in2out {1}
+se::save_metric timing.setup.numViolatingPaths.in2out {0}
+se::save_metric timing.setup.WNS.clkgate {4.350 ns }
+se::save_metric timing.setup.TNS.clkgate {0.000 ns }
+se::save_metric timing.setup.numPaths.clkgate {6}
+se::save_metric timing.setup.numViolatingPaths.clkgate {0}
+se::save_metric timing.DRV.maxCap.real.nets {0}
+se::save_metric timing.DRV.maxCap.real.terms {0}
+se::save_metric timing.DRV.maxCap.real.Worst {0.000}
+se::save_metric timing.DRV.maxCap.total.nets {0}
+se::save_metric timing.DRV.maxCap.total.terms {0}
+se::save_metric timing.DRV.maxTran.real.nets {0}
+se::save_metric timing.DRV.maxTran.real.terms {0}
+se::save_metric timing.DRV.maxTran.real.Worst {0.000}
+se::save_metric timing.DRV.maxTran.total.nets {0}
+se::save_metric timing.DRV.maxTran.total.terms {0}
+se::save_metric timing.DRV.maxFanout.real.nets {0}
+se::save_metric timing.DRV.maxFanout.real.terms {0}
+se::save_metric timing.DRV.maxFanout.real.Worst {0.000}
+se::save_metric timing.DRV.maxFanout.total.nets {0}
+se::save_metric timing.DRV.maxFanout.total.terms {0}
+se::save_metric design.util {10.528 %}
+se::save_metric cputime {0:00:04.2 }
+se::save_metric realtime {0:00:04.0 }
+se::save_metric mem {600.238 M}
+se::end_metric optDesign {-postRoute}
+se::start_metric optDesign {-postRoute -hold}
+se::save_metric timing.setup.WNS.all {0.090 ns }
+se::save_metric timing.setup.TNS.all {0.000 ns }
+se::save_metric timing.setup.numPaths.all {174}
+se::save_metric timing.setup.numViolatingPaths.all {0}
+se::save_metric timing.setup.WNS.reg2reg {0.090 ns }
+se::save_metric timing.setup.TNS.reg2reg {0.000 ns }
+se::save_metric timing.setup.numPaths.reg2reg {83}
+se::save_metric timing.setup.numViolatingPaths.reg2reg {0}
+se::save_metric timing.setup.WNS.in2reg {1.105 ns }
+se::save_metric timing.setup.TNS.in2reg {0.000 ns }
+se::save_metric timing.setup.numPaths.in2reg {76}
+se::save_metric timing.setup.numViolatingPaths.in2reg {0}
+se::save_metric timing.setup.WNS.reg2out {1.222 ns }
+se::save_metric timing.setup.TNS.reg2out {0.000 ns }
+se::save_metric timing.setup.numPaths.reg2out {15}
+se::save_metric timing.setup.numViolatingPaths.reg2out {0}
+se::save_metric timing.setup.WNS.in2out {1.932 ns }
+se::save_metric timing.setup.TNS.in2out {0.000 ns }
+se::save_metric timing.setup.numPaths.in2out {1}
+se::save_metric timing.setup.numViolatingPaths.in2out {0}
+se::save_metric timing.setup.WNS.clkgate {4.350 ns }
+se::save_metric timing.setup.TNS.clkgate {0.000 ns }
+se::save_metric timing.setup.numPaths.clkgate {6}
+se::save_metric timing.setup.numViolatingPaths.clkgate {0}
+se::save_metric timing.hold.WNS.all {0.033 ns }
+se::save_metric timing.hold.TNS.all {0.000 ns }
+se::save_metric timing.hold.numPaths.all {174}
+se::save_metric timing.hold.numViolatingPaths.all {0}
+se::save_metric timing.hold.WNS.reg2reg {0.033 ns }
+se::save_metric timing.hold.TNS.reg2reg {0.000 ns }
+se::save_metric timing.hold.numPaths.reg2reg {83}
+se::save_metric timing.hold.numViolatingPaths.reg2reg {0}
+se::save_metric timing.hold.WNS.in2reg {1.153 ns }
+se::save_metric timing.hold.TNS.in2reg {0.000 ns }
+se::save_metric timing.hold.numPaths.in2reg {76}
+se::save_metric timing.hold.numViolatingPaths.in2reg {0}
+se::save_metric timing.hold.WNS.reg2out {4.937 ns }
+se::save_metric timing.hold.TNS.reg2out {0.000 ns }
+se::save_metric timing.hold.numPaths.reg2out {15}
+se::save_metric timing.hold.numViolatingPaths.reg2out {0}
+se::save_metric timing.hold.WNS.in2out {6.793 ns }
+se::save_metric timing.hold.TNS.in2out {0.000 ns }
+se::save_metric timing.hold.numPaths.in2out {1}
+se::save_metric timing.hold.numViolatingPaths.in2out {0}
+se::save_metric timing.hold.WNS.clkgate {0.134 ns }
+se::save_metric timing.hold.TNS.clkgate {0.000 ns }
+se::save_metric timing.hold.numPaths.clkgate {6}
+se::save_metric timing.hold.numViolatingPaths.clkgate {0}
+se::save_metric timing.DRV.maxCap.real.nets {0}
+se::save_metric timing.DRV.maxCap.real.terms {0}
+se::save_metric timing.DRV.maxCap.real.Worst {0.000}
+se::save_metric timing.DRV.maxCap.total.nets {0}
+se::save_metric timing.DRV.maxCap.total.terms {0}
+se::save_metric timing.DRV.maxTran.real.nets {0}
+se::save_metric timing.DRV.maxTran.real.terms {0}
+se::save_metric timing.DRV.maxTran.real.Worst {0.000}
+se::save_metric timing.DRV.maxTran.total.nets {0}
+se::save_metric timing.DRV.maxTran.total.terms {0}
+se::save_metric timing.DRV.maxFanout.real.nets {0}
+se::save_metric timing.DRV.maxFanout.real.terms {0}
+se::save_metric timing.DRV.maxFanout.real.Worst {0.000}
+se::save_metric timing.DRV.maxFanout.total.nets {0}
+se::save_metric timing.DRV.maxFanout.total.terms {0}
+se::save_metric design.util {10.528 %}
+se::save_metric cputime {0:00:02.8 }
+se::save_metric realtime {0:00:02.0 }
+se::save_metric mem {599.223 M}
+se::end_metric optDesign {-postRoute -hold}

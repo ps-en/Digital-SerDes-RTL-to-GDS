@@ -1,0 +1,202 @@
+
+
+
+
+
+Tracing Clock pad_clk
+
+****** Clock Tree (pad_clk) Structure
+Nr. Subtrees                   : 8
+Nr. Sinks                      : 68
+Nr.          Rising  Sync Pins : 68
+Nr. Inverter Rising  Sync Pins : 0
+Nr.          Falling Sync Pins : 0
+Nr. Inverter Falling Sync Pins : 0
+Nr. Unsync Pins                : 0
+
+** Leaf Pins
+CELL (PORT)                            Nr.
+-----------------------------------------------
+DFFRHQXL (CK)                           8
+JKFFRXL (CK)                            1
+DFFRX1 (CK)                             3
+SDFFRHQX1 (CK)                          3
+DFFSXL (CK)                             5
+DFFRHQX1 (CK)                           34
+SDFFRHQXL (CK)                          8
+TLATNXL (GN)                            6
+-----------------------------------------------
+
+
+
+
+** Unsync Pins
+CELL (PORT)                            Nr.
+-----------------------------------------------
+-----------------------------------------------
+
+
+
+
+** Gate Component Input Pins
+CELL (PORT)                            Nr.
+-----------------------------------------------
+AND2X1 (A)                              3
+PDIDGZ (PAD)                            1
+AND2X1 (B)                              3
+-----------------------------------------------
+
+
+
+** Subtree Detail
+*DEPTH 0 Input_Pin: (EMPTY) Output_Pin: (pad_clk) Cell: (EMPTY) Net: (pad_clk) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Unsync Pins            : 0
+          Nr. of Total Sync Pins        : 0
+          Nr. of     Rising  Sync Pins  : 0
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 1
+*DEPTH 1 Input_Pin: (u_pad_clk/PAD) Output_Pin: (u_pad_clk/C) Cell: (PDIDGZ) Net: (core_clk) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Unsync Pins            : 0
+          Nr. of Total Sync Pins        : 11
+          Nr. of     Rising  Sync Pins  : 11
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 6
+*DEPTH 2 Input_Pin: (u_core/data_in_latch/RC_CG_HIER_INST1/g12/B) Output_Pin: (u_core/data_in_latch/RC_CG_HIER_INST1/g12/Y) Cell: (AND2X1) Net: (u_core/data_in_latch/rc_gclk) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Unsync Pins            : 0
+          Nr. of Total Sync Pins        : 8
+          Nr. of     Rising  Sync Pins  : 8
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+*DEPTH 2 Input_Pin: (u_core/decode_data/RC_CG_HIER_INST2/g12/A) Output_Pin: (u_core/decode_data/RC_CG_HIER_INST2/g12/Y) Cell: (AND2X1) Net: (u_core/decode_data/rc_gclk) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Unsync Pins            : 0
+          Nr. of Total Sync Pins        : 10
+          Nr. of     Rising  Sync Pins  : 10
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+*DEPTH 2 Input_Pin: (u_core/encode_data/RC_CG_HIER_INST3/g12/B) Output_Pin: (u_core/encode_data/RC_CG_HIER_INST3/g12/Y) Cell: (AND2X1) Net: (u_core/encode_data/rc_gclk) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Unsync Pins            : 0
+          Nr. of Total Sync Pins        : 11
+          Nr. of     Rising  Sync Pins  : 11
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+*DEPTH 2 Input_Pin: (u_core/par_to_ser/RC_CG_HIER_INST4/g12/A) Output_Pin: (u_core/par_to_ser/RC_CG_HIER_INST4/g12/Y) Cell: (AND2X1) Net: (u_core/par_to_ser/rc_gclk) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Unsync Pins            : 0
+          Nr. of Total Sync Pins        : 10
+          Nr. of     Rising  Sync Pins  : 10
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+*DEPTH 2 Input_Pin: (u_core/tx_fsm/RC_CG_HIER_INST7/g12/B) Output_Pin: (u_core/tx_fsm/RC_CG_HIER_INST7/g12/Y) Cell: (AND2X1) Net: (u_core/tx_fsm/rc_gclk) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Unsync Pins            : 0
+          Nr. of Total Sync Pins        : 4
+          Nr. of     Rising  Sync Pins  : 4
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+*DEPTH 2 Input_Pin: (u_core/RC_CG_DECLONE_HIER_INST/g12/A) Output_Pin: (u_core/RC_CG_DECLONE_HIER_INST/g12/Y) Cell: (AND2X1) Net: (u_core/rc_gclk) NO-INV
+          Nr. of Exclude Pins           : 0
+          Nr. of Unsync Pins            : 0
+          Nr. of Total Sync Pins        : 14
+          Nr. of     Rising  Sync Pins  : 14
+          Nr. of Inv Rising  Sync Pins  : 0
+          Nr. of     Falling Sync Pins  : 0
+          Nr. of Inv Falling Sync Pins  : 0
+          Nr. of Gated Clocks           : 0
+***********************************************************
+
+****** Pre CTS Detail Structure for clock pad_clk
+*DEPTH 0: pad_clk
+ *DEPTH 1: u_pad_clk(PAD->C)
+  (Sync)u_core/data_in_latch/RC_CG_HIER_INST1/enl_reg/GN
+  (Sync)u_core/decode_data/RC_CG_HIER_INST2/enl_reg/GN
+  (Sync)u_core/encode_data/RC_CG_HIER_INST3/enl_reg/GN
+  (Sync)u_core/par_to_ser/RC_CG_HIER_INST4/enl_reg/GN
+  (Sync)u_core/rx_fsm/par_en_reg/CK
+  (Sync)u_core/tx_fsm/RC_CG_HIER_INST7/enl_reg/GN
+  (Sync)u_core/tx_fsm/state_reg[1]/CK
+  (Sync)u_core/tx_fsm/state_reg[0]/CK
+  (Sync)u_core/RC_CG_DECLONE_HIER_INST/enl_reg/GN
+  (Sync)u_core/done_q_reg/CK
+  (Sync)u_core/sticky_q_reg/CK
+  *DEPTH 2: u_core/data_in_latch/RC_CG_HIER_INST1/g12(B->Y)
+   (Sync)u_core/data_in_latch/data_8b_out_reg[6]/CK
+   (Sync)u_core/data_in_latch/data_8b_out_reg[4]/CK
+   (Sync)u_core/data_in_latch/data_8b_out_reg[0]/CK
+   (Sync)u_core/data_in_latch/data_8b_out_reg[7]/CK
+   (Sync)u_core/data_in_latch/data_8b_out_reg[2]/CK
+   (Sync)u_core/data_in_latch/data_8b_out_reg[5]/CK
+   (Sync)u_core/data_in_latch/data_8b_out_reg[1]/CK
+   (Sync)u_core/data_in_latch/data_8b_out_reg[3]/CK
+  *DEPTH 2: u_core/decode_data/RC_CG_HIER_INST2/g12(A->Y)
+   (Sync)u_core/decode_data/data_8b_out_reg[0]/CK
+   (Sync)u_core/decode_data/data_8b_out_reg[4]/CK
+   (Sync)u_core/decode_data/data_8b_out_reg[5]/CK
+   (Sync)u_core/decode_data/data_8b_out_reg[6]/CK
+   (Sync)u_core/decode_data/data_8b_out_reg[7]/CK
+   (Sync)u_core/decode_data/data_8b_out_reg[1]/CK
+   (Sync)u_core/decode_data/data_8b_out_reg[2]/CK
+   (Sync)u_core/decode_data/data_8b_out_reg[3]/CK
+   (Sync)u_core/decode_data/error_flag_reg/CK
+   (Sync)u_core/decode_data/rd_reg/CK
+  *DEPTH 2: u_core/encode_data/RC_CG_HIER_INST3/g12(B->Y)
+   (Sync)u_core/encode_data/data_10b_out_reg[8]/CK
+   (Sync)u_core/encode_data/data_10b_out_reg[1]/CK
+   (Sync)u_core/encode_data/data_10b_out_reg[0]/CK
+   (Sync)u_core/encode_data/data_10b_out_reg[7]/CK
+   (Sync)u_core/encode_data/data_10b_out_reg[3]/CK
+   (Sync)u_core/encode_data/data_10b_out_reg[9]/CK
+   (Sync)u_core/encode_data/data_10b_out_reg[2]/CK
+   (Sync)u_core/encode_data/data_10b_out_reg[6]/CK
+   (Sync)u_core/encode_data/data_10b_out_reg[5]/CK
+   (Sync)u_core/encode_data/data_10b_out_reg[4]/CK
+   (Sync)u_core/encode_data/rd_reg/CK
+  *DEPTH 2: u_core/par_to_ser/RC_CG_HIER_INST4/g12(A->Y)
+   (Sync)u_core/par_to_ser/sr_reg[9]/CK
+   (Sync)u_core/par_to_ser/sr_reg[8]/CK
+   (Sync)u_core/par_to_ser/sr_reg[7]/CK
+   (Sync)u_core/par_to_ser/sr_reg[6]/CK
+   (Sync)u_core/par_to_ser/sr_reg[5]/CK
+   (Sync)u_core/par_to_ser/sr_reg[4]/CK
+   (Sync)u_core/par_to_ser/sr_reg[3]/CK
+   (Sync)u_core/par_to_ser/sr_reg[2]/CK
+   (Sync)u_core/par_to_ser/sr_reg[1]/CK
+   (Sync)u_core/par_to_ser/sr_reg[0]/CK
+  *DEPTH 2: u_core/tx_fsm/RC_CG_HIER_INST7/g12(B->Y)
+   (Sync)u_core/tx_fsm/cnt_reg[3]/CK
+   (Sync)u_core/tx_fsm/cnt_reg[2]/CK
+   (Sync)u_core/tx_fsm/cnt_reg[1]/CK
+   (Sync)u_core/tx_fsm/cnt_reg[0]/CK
+  *DEPTH 2: u_core/RC_CG_DECLONE_HIER_INST/g12(A->Y)
+   (Sync)u_core/rx_fsm/cnt_reg[3]/CK
+   (Sync)u_core/rx_fsm/cnt_reg[2]/CK
+   (Sync)u_core/rx_fsm/cnt_reg[1]/CK
+   (Sync)u_core/rx_fsm/cnt_reg[0]/CK
+   (Sync)u_core/ser_to_par/par_out_reg[9]/CK
+   (Sync)u_core/ser_to_par/par_out_reg[8]/CK
+   (Sync)u_core/ser_to_par/par_out_reg[6]/CK
+   (Sync)u_core/ser_to_par/par_out_reg[5]/CK
+   (Sync)u_core/ser_to_par/par_out_reg[4]/CK
+   (Sync)u_core/ser_to_par/par_out_reg[3]/CK
+   (Sync)u_core/ser_to_par/par_out_reg[2]/CK
+   (Sync)u_core/ser_to_par/par_out_reg[1]/CK
+   (Sync)u_core/ser_to_par/par_out_reg[0]/CK
+   (Sync)u_core/ser_to_par/par_out_reg[7]/CK

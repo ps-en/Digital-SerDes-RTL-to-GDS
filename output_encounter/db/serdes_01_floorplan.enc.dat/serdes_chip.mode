@@ -1,0 +1,18 @@
+catch { setDesignMode -process 180 }
+catch { setAnalysisMode -analysisType onChipVariation }
+catch { setAnalysisMode -cppr both }
+catch { setTrialRouteMode -maxRouteLayer 6 }
+setExtractRCMode  -engine preRoute
+catch { setDelayCalMode -betaEngine sgs2 }
+catch { setDelayCalMode -engine aae }
+catch { setCTSMode -routeTopPreferredLayer Metal6 }
+catch {setNanoRouteMode -quiet -routeTopRoutingLayer 6}
+
+catch { setPlaceMode -maxRouteLayer 6 }
+catch { setPlaceMode -placeIoPins true }
+setIlmMode -highFanoutPort true -loopBack false 
+catch { setAddRingMode -stacked_via_bottom_layer Metal1 }
+catch { setAddRingMode -stacked_via_top_layer Metal6 }
+catch { setAddStripeMode -stacked_via_bottom_layer Metal1 }
+catch { setAddStripeMode -stacked_via_top_layer Metal6 }
+catch { setPinAssignMode -maxLayer 6 }

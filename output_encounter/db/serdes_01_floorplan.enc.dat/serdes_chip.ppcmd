@@ -1,0 +1,86 @@
+# PPCMD 1 
+# sroute -connect { corePin padPin padRing floatingStripe } -layerChangeRange { Metal1 Metal6 } -blockPinTarget { nearestRingStripe nearestTarget } -padPinPortConnect { allPort oneGeom } -stripeSCpinTarget { blockring padring ring stripe ringpin blockpin } -checkAlignedSecondaryPin 1 -blockPin useLef -allowJogging 1 -crossoverViaBottomLayer Metal1 -allowLayerChange 1 -targetViaTopLayer Metal6 -crossoverViaTopLayer Metal6 -targetViaBottomLayer Metal1 -nets { VSS VDD }
+# 5 
+# 16 
+# 0 
+# 0 
+# 0 
+# 0 
+# BOX_LIST 
+# END_BOX_LIST 
+# NET_INFO_LIST 
+# END_NET_INFO_LIST 
+# END_PPCMD 1 
+
+# PPCMD 2 
+# addStripe -nets {VDD VSS} -layer Metal6 -direction vertical -width 1.5 -spacing 0.8 -set_to_set_distance 40 -start_from left -start_x 10 -padcore_ring_top_layer_limit Metal6 -padcore_ring_bottom_layer_limit Metal4 -block_ring_top_layer_limit Metal6 -block_ring_bottom_layer_limit Metal4 -merge_stripes_value 0.4 -stacked_via_bottom_layer Metal1 -stacked_via_top_layer Metal6
+# 4 
+# 2 
+# 0 
+# 0 
+# 0 
+# 0 
+# BOX_LIST 
+# END_BOX_LIST 
+# NET_INFO_LIST 
+# END_NET_INFO_LIST 
+# END_PPCMD 2 
+
+# PPCMD 3 
+# addRing -nets {VDD VSS} -type core_rings -follow core -layer {top Metal5 bottom Metal5 left Metal6 right Metal6} -width 1.5 -spacing 0.8 -offset 0.8 -center 1 -jog_distance 0.4 -threshold 0.4 -layer_top Metal5 -layer_bottom Metal5 -layer_left Metal6 -layer_right Metal6 -width_top {1.5} -width_bottom {1.5} -width_left {1.5} -width_right {1.5} -spacing_top {0.8} -spacing_bottom {0.8} -spacing_left {0.8} -spacing_right {0.8} -offset_top {0.8} -offset_bottom {0.8} -offset_left {0.8} -offset_right {0.8} -stacked_via_top_layer Metal6 -stacked_via_bottom_layer Metal1
+# 3 
+# 32 
+# 1 
+# 0 
+# 0 
+# 0 
+# BOX_LIST 
+# END_BOX_LIST 
+# NET_INFO_LIST 
+# VSS 3000 5 1 0 0 0 0 0 
+# RING_PT_INFO_LIST 
+# 870270 474060 870270 1025780 
+# END_RING_PT_INFO_LIST 
+# VSS 3000 6 1 0 0 0 0 0 
+# RING_PT_INFO_LIST 
+# 474260 749920 1266280 749920 
+# END_RING_PT_INFO_LIST 
+# VDD 3000 5 1 0 0 0 0 0 
+# RING_PT_INFO_LIST 
+# 870270 478660 870270 1021180 
+# END_RING_PT_INFO_LIST 
+# VDD 3000 6 1 0 0 0 0 0 
+# RING_PT_INFO_LIST 
+# 478860 749920 1261680 749920 
+# END_RING_PT_INFO_LIST 
+# END_NET_INFO_LIST 
+# END_PPCMD 3 
+
+# PPCMD 4 
+# setAddStripeMode -stacked_via_bottom_layer Metal1 -stacked_via_top_layer Metal6
+# 2 
+# 0 
+# 0 
+# 0 
+# 0 
+# 0 
+# BOX_LIST 
+# END_BOX_LIST 
+# NET_INFO_LIST 
+# END_NET_INFO_LIST 
+# END_PPCMD 4 
+
+# PPCMD 5 
+# setAddRingMode -stacked_via_bottom_layer Metal1 -stacked_via_top_layer Metal6
+# 1 
+# 0 
+# 0 
+# 0 
+# 0 
+# 0 
+# BOX_LIST 
+# END_BOX_LIST 
+# NET_INFO_LIST 
+# END_NET_INFO_LIST 
+# END_PPCMD 5 
+
